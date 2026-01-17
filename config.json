@@ -1,0 +1,40 @@
+{
+  "grid": {
+    "rows": 2,
+    "columns": 4
+  },
+  "buttons": [
+    {
+      "row": 0,
+      "column": 0,
+      "label": "Cat",
+      "icon": "icons/cat.png",
+      "cmd": "python",
+      "params": ["scripts/play_sound.py", "sounds/meow.wav"]
+    },
+    {
+      "row": 0,
+      "column": 1,
+      "label": "Dog",
+      "icon": "icons/dog.png",
+      "cmd": "python",
+      "params": ["scripts/play_sound.py", "sounds/bark.wav"]
+    },
+    {
+      "row": 0,
+      "column": 2,
+      "label": "Duck",
+      "icon": "icons/duck.png",
+      "cmd": "python",
+      "params": ["scripts/play_sound.py", "sounds/quack.wav"]
+    },
+    {
+      "row": 0,
+      "column": 3,
+      "label": "Cow",
+      "icon": "icons/cow.png",
+      "cmd": "python",
+      "params": ["scripts/play_sound.py", "sounds/moo.wav"]
+    }
+  ]
+}
