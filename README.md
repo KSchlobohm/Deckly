@@ -94,6 +94,10 @@ All events are logged to both `stdout` and `deckly.log`:
 - Command execution attempts
 - Errors
 
+## Attribution
+
+- App icon: "Layers" by Trinh Ho, from icon-icons.com, licensed under CC BY 4.0. Source: https://icon-icons.com/icon/layers/96727
+
 ## License
 
 MIT
